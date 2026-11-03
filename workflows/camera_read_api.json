@@ -1,0 +1,24 @@
+{
+ "1": {
+  "class_type": "RNCameraRead",
+  "inputs": {
+   "video_path": "reference.mp4",
+   "cut_threshold": 0.35,
+   "min_shot_sec": 0.4,
+   "subject": "{subject}",
+   "save_csv": true
+  }
+ },
+ "2": {
+  "class_type": "RNCameraMovePrompt",
+  "inputs": {
+   "report_json": [
+    "1",
+    0
+   ],
+   "shot": 1,
+   "subject": "the hero",
+   "scene": "Night market in the rain, neon reflections."
+  }
+ }
+}
