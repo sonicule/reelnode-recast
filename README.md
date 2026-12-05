@@ -89,6 +89,9 @@ To reuse a move, swap `RN_Subject` for your own character. Camera paths for AI-g
 
 `library/camera_moves_cmv.md` has 39 subject-neutral camera-move cards plus 4 signature takes, read from a 456-shot reel and checked by eye. Each card has a prompt, timing, sound and lighting notes, and the measured motion.
 
+## REEL/NODE guide page
+`guide/features/recast.md` is this pack's page in REEL/NODE's 📖 Guide (REEL/NODE reads it from here; without REEL/NODE it's just a file). Since 1.1.1.
+
 ## Install
 
 ```
