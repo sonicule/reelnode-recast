@@ -1,7 +1,7 @@
 [project]
 name = "reelnode-recast"
 description = "Recast a performance (H3), lift it with LTX-2.5 Alpha Gen, composite it on any plate, read camera moves from clips and restage them in Blender. From REEL/NODE. #OpenSourceHiggsfield"
-version = "1.1.0"
+version = "1.1.1"
 license = { file = "LICENSE" }
 dependencies = ["numpy", "pillow", "opencv-python-headless"]
 

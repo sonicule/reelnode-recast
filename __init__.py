@@ -6,7 +6,7 @@ The "Recast" sidebar tab (web/) drives all of it without wiring nodes by hand.
 """
 from .nodes import NODE_CLASS_MAPPINGS, NODE_DISPLAY_NAME_MAPPINGS
 
-__version__ = "1.1.0"
+__version__ = "1.1.1"
 WEB_DIRECTORY = "./web"
 
 try:
